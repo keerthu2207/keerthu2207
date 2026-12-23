@@ -1,7 +1,7 @@
 Hi 👋, I'm Keerthanaa SS
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Proficient+in+Python+,SQL" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Proficient+in+Python,SQL" />
 </p>
 
 👩‍💻 About Me
@@ -18,51 +18,6 @@ Hi 👋, I'm Keerthanaa SS
 
 🛠️ Technical Skills
 
-Programming Languages
+<p align="center">   <img src="https://skillicons.dev/icons?i=python,c,html,css,js,django,react,bootstrap,mysql,sqlite,mongodb,git,github,tensorflow,pytorch,vscode&perline=8" />   <br>   Python | C | HTML | CSS | JavaScript | Django | React | Bootstrap | MySQL | SQLite | MongoDB | Git | GitHub | TensorFlow | PyTorch | VS Code </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css" />
-</p>
-
-Frameworks & Libraries
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,react,bootstrap,tensorflow,pytorch" />
-</p>
-
-Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-AI / ML & Data Science
-
-PyTorch
-
-TensorFlow
-
-Scikit-learn
-
-NumPy
-
-Pandas
-
-Hugging Face
-
-Transformer Models
-
-Retrieval-Augmented Generation (RAG)
-
-Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
-</p>
-
-MySQL Workbench
-
-Power BI
-
-Tableau
-
+Additional Technologies: SQL Server, Django REST Framework, Scikit-learn, NumPy, Pandas, Hugging Face, Jupyter Notebook, Power BI, Tableau.
