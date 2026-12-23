@@ -1,27 +1,68 @@
-<h1 align="center">
-  Hi 👋, I'm <span style="color:#FF1493;">Keerthanaa SS</span>
-</h1>
+Hi 👋, I'm Keerthanaa SS
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;Proficient+in+Python,+SQL;" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Python+%7C+React+%7C+Django;Building+Real-World+Applications" />
 </p>
 
----
+👩‍💻 About Me
 
-## 👩‍💻 About Me 
+💻 I have a strong foundation in programming languages including Python, C, JavaScript, HTML, CSS, and SQL.
 
-💻 I have a strong foundation in programming languages such as **Python and C**.  
+🌐 Experienced in full-stack web development using React.js, Django, Django REST Framework, and database technologies such as MySQL, SQLite, and SQL Server.
 
-🌐 I am proficient in **HTML, CSS, JavaScript**, and backend development using **Django**, along with database management using **MySQL**.  
+🤖 Exploring Artificial Intelligence and Machine Learning, including Transformer models, RAG chatbots, and document intelligence using PyTorch, TensorFlow, and Hugging Face.
 
-🚀 I have hands-on experience in developing web applications, which has strengthened my technical and problem-solving skills.  
+🚀 Hands-on experience in developing full-stack applications, REST APIs, authentication systems, and responsive web applications.
 
-⚡ I am a quick learner, highly adaptable, and passionate about continuous learning and applying my knowledge to real-world challenges.
+⚡ A quick learner and adaptable developer passionate about solving real-world problems and continuously exploring emerging technologies.
 
----
+🛠️ Technical Skills
 
-## 🛠️ Technical Skills
+Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,js,django,mysql,git,github,bootstrap&perline=5" /><br>Python|C|HTML|CSS|Javascript|Django|Mysql|Git|Github|Bootstrap
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,js,html,css" />
 </p>
+
+Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,react,bootstrap,tensorflow,pytorch" />
+</p>
+
+Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+AI / ML & Data Science
+
+PyTorch
+
+TensorFlow
+
+Scikit-learn
+
+NumPy
+
+Pandas
+
+Hugging Face
+
+Transformer Models
+
+Retrieval-Augmented Generation (RAG)
+
+Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+</p>
+
+MySQL Workbench
+
+Power BI
+
+Tableau
+
