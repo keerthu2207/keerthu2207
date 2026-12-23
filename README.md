@@ -1,7 +1,7 @@
 Hi 👋, I'm Keerthanaa SS
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Python+%7C+React+%7C+Django;Building+Real-World+Applications" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=FF1493&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Proficient+in+Python+,SQL" />
 </p>
 
 👩‍💻 About Me
